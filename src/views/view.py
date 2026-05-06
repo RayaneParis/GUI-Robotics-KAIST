@@ -185,7 +185,7 @@ class MainView(QWidget):
         self.graphic_data_tab.setLayout(graphic_data_layout)
 
     def init_3d_visualization(self):
-        gait_swing_left_joint_position = pd.read_csv('') # Insert file path
+        gait_swing_left_joint_position = pd.read_csv("") # Insert file path
 
         gait_swing_left_joint_position_np = gait_swing_left_joint_position.iloc[1:].to_numpy()
 

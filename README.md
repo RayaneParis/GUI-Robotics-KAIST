@@ -1,77 +1,146 @@
-## GUI_robotics ##
-Interface Graphique (Graphical User Interface)
-Ce projet est une interface graphique (GUI) pour visualiser et simuler les mouvements des articulations. 
+<div align="center">
 
-L'interface est construite avec PyQt5 et intègre Matplotlib pour l'affichage et la visualisation des données. Les principales fonctionnalités incluent le contrôle de la simulation, la visualisation des données, les réglages de contrôle du mouvement et la détection de défauts.
+<br/>
 
-1) Fonctionnalités :
+```
+ ██████╗ ██╗   ██╗██╗      ██████╗  ██████╗  ██████╗ ████████╗██╗ ██████╗███████╗
+██╔════╝ ██║   ██║██║     ██╔══██╗██╔═══██╗██╔═══██╗╚══██╔══╝██║██╔════╝██╔════╝
+██║  ███╗██║   ██║██║     ██████╔╝██║   ██║██║   ██║   ██║   ██║██║     ███████╗
+██║   ██║██║   ██║██║     ██╔══██╗██║   ██║██║   ██║   ██║   ██║██║     ╚════██║
+╚██████╔╝╚██████╔╝██║     ██║  ██║╚██████╔╝╚██████╔╝   ██║   ██║╚██████╗███████║
+ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚═════╝    ╚═╝   ╚═╝ ╚═════╝╚══════╝
+```
 
-- Fenêtre d'Ouverture
-- Écran d'accueil: Affiche un écran introductif avec une image et des boutons pour ouvrir l'interface principale ou fermer l'application.
-- Interface Principale (MuJoCoApp)
+<h3>Interface Graphique de Visualisation Robotique</h3>
 
-2) Onglet Simulation :
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Architecture-MVC-00897B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Stage-KAIST%20%F0%9F%87%B0%F0%9F%87%B7-E8453C?style=for-the-badge"/>
+</p>
 
-- Visualisation 3D/2D: Affiche les positions et mouvements des articulations en 3D et 2D.
-- Valeurs des Articulations: Affiche les valeurs actuelles des positions de chaque articulation.
-- Détection de Défauts: Surveille et affiche les défauts de la simulation.
-- Indicateur de Batterie et d'État: Montre le niveau de batterie et l'état actuel de la simulation.
-- Affichage d'Action: Affiche l'action en cours de simulation.
-- Boutons de Contrôle: Boutons pour démarrer et arrêter la simulation.
-  
-3) Onglet Mouvement :
+<p><em>Développé lors d'un stage à <strong>KAIST — Korea Advanced Institute of Science and Technology</strong><br/>Avril 2024 → Juillet 2024</em></p>
 
-- Charger CSV: Charger des données de mouvement à partir d'un fichier CSV.
-- Enregistrer CSV: Enregistrer les données de mouvement actuelles dans un fichier CSV.
-- Zone de Traçage: Visualise les données de mouvement chargées.
-- Bouton de Sortie: Fermer l'application.
-- Onglet Contrôle du Mouvement:
+</div>
 
-- Charger le CSV de Mouvement: Charger des données de mouvement pour les réglages de contrôle.
-- Réconversion et Confirmation: Boutons pour la réconversion et la confirmation des réglages de contrôle du mouvement.
-- Zone de Traçage: Visualise les données de contrôle du mouvement.
+---
 
-4) Onglet Données :
+## À propos
 
-- Matplotlib Canvas: Zone de traçage pour visualiser les données des articulations à partir des fichiers CSV.
-- Bouton de Sortie: Fermer l'application.
-  
-5) Onglet Données Graphiques :
+**GUI-Robotics** est une application graphique Python permettant de **visualiser, simuler et analyser** les mouvements articulaires d'un système robotique ou biomécanique.
 
-- Sélecteur d'Articulation: Menu déroulant pour sélectionner une articulation spécifique à visualiser.
-- Matplotlib Canvas: Zone de traçage pour visualiser les données de l'articulation sélectionnée.
-- Bouton de Sortie: Fermer l'application.
-- Contrôle de la Simulation
-- Démarrer la Simulation: Commence la simulation, mettant à jour les positions des articulations et visualisant les mouvements.
-- Arrêter la Simulation: Arrête la simulation.
-- Gestion du Niveau de Batterie: Simule la consommation de batterie et met à jour l'indicateur de batterie.
-- Détection de Défauts: Surveille les défauts dans la simulation et affiche des messages en cas de détection.
-- Visualisation
-- Mouvements des Articulations 3D/2D: Visualise les mouvements des articulations en 3D et 2D.
-- Centre de Masse (CoM): Calcule et visualise le centre de masse des articulations.
-- Zoom et Déplacement: Permet de zoomer et de déplacer la visualisation pour une inspection détaillée.
-- Installation et Configuration
-  
-6) Dépendances : Assurez-vous d'avoir Python 3.x installé avec les packages suivants:
-   
-- PyQt5
-- Matplotlib
-- Pandas
-- NumPy
+Conçue dans un contexte de recherche, elle offre une interface claire et interactive pour explorer des données de mouvement au format CSV, avec des représentations 2D et 3D en temps réel.
 
-7) Clonage :
-   
-- Cloner le Dépôt: bash
-- Copier le code : git clone https://github.com/RayaneUPEC/GUI-Robotics
-cd mujoco-gui
-- Exécuter l'Application: bash
-Copier le code
+---
+
+## Fonctionnalités
+
+### 🖥️ Interface principale
+
+| Composant | Description |
+|---|---|
+| Fenêtre d'accueil | Image d'intro + boutons d'entrée / fermeture |
+| Navigation par onglets | Séparation claire entre Simulation et Données |
+| Indicateurs d'état | Batterie, action en cours, statut de simulation |
+
+---
+
+### 🤖 Onglet Simulation
+
+Visualisation et contrôle en temps réel des mouvements articulaires.
+
+- **Rendu 3D** des positions articulaires et connexions
+- **Projection 2D** complémentaire
+- Affichage des **coordonnées X, Y, Z** de chaque articulation
+- Calcul et affichage du **centre de masse**
+- Contrôles : démarrage / arrêt de la simulation
+- Zone dédiée à la **détection de défauts**
+
+---
+
+### 📊 Onglet Données
+
+Analyse graphique des fichiers CSV de mouvement.
+
+- Sélection interactive d'une articulation
+- Courbes de position selon les axes **X, Y et Z**
+- Visualisation via **Matplotlib**
+- Analyse de l'évolution temporelle des mouvements
+
+---
+
+## Architecture
+
+Le projet suit le patron **MVC (Model — View — Controller)** :
+
+```
+Model      →   Gestion des données CSV et état de la simulation
+View       →   Interface graphique, affichage 2D/3D, onglets
+Controller →   Liaison modèle/vue, gestion des interactions utilisateur
+```
+
+---
+
+## Structure du projet
+
+```
+GUI-Robotics/
+│
+├── main.py                  # Point d'entrée
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+└── src/
+    ├── controllers/
+    │   └── controller.py    # Logique de contrôle
+    │
+    ├── models/
+    │   └── model.py         # Données et état
+    │
+    ├── views/
+    │   └── view.py          # Interface graphique
+    │
+    ├── performance/
+    │   └── performance.py   # Mesures de performance
+    │
+    ├── data/
+    │   ├── gait_swing_left_joint_position.csv
+    │   └── updated_cleaned_gait_swing_left_joint_position.csv
+    │
+    └── css/
+        └── style.css
+```
+
+---
+
+## Installation
+
+```bash
+# Cloner le dépôt
+git clone https://github.com/RayaneParis/GUI-Robotics.git
+cd GUI-Robotics
+
+# Installer les dépendances
+pip install -r requirements.txt
+
+# Lancer l'application
 python main.py
+```
 
-8) Structure des Fichiers
+---
 
-- main.py: Point d'entrée principal pour l'application.
-- img/: Répertoire contenant les images utilisées dans l'interface.
-- css/: Répertoire contenant les styles CSS pour l'interface.
+## Contexte
 
-# GUI-Robotics # 2023-2024
+Ce projet a été développé lors d'un stage de recherche au **KAIST (Korea Advanced Institute of Science and Technology)**, en Corée du Sud, d'avril à juillet 2024.
+
+Il s'inscrit dans un domaine à l'intersection de la **robotique**, de la **simulation de mouvement** et de la **visualisation de données**, avec pour ambition de rendre accessibles et lisibles des données articulaires brutes dans un environnement de recherche.
+
+---
+
+<div align="center">
+
+<sub>Stage réalisé à KAIST, Corée du Sud · Avril – Juillet 2024</sub>
+
+</div>

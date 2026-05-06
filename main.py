@@ -1,13 +1,13 @@
 import sys
 from PyQt5.QtWidgets import QApplication
-from models.model import Model
-from views.view import OpeningWindow, MainView
-from controllers.controller import Controller
+from src.models.model import Model
+from src.views.view import OpeningWindow, MainView
+from src.controllers.controller import Controller
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
 
-    with open("#css#", "r") as f:
+    with open("src/css/style.css", "r") as f:
         css = f.read()
         app.setStyleSheet(css)
 
